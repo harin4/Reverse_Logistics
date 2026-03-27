@@ -1,0 +1,14 @@
+/* Reset & base - imported from global.css as well */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Inter', sans-serif;
+  background: #102022;
+  color: rgba(255,255,255,0.95);
+  -webkit-font-smoothing: antialiased;
+}
